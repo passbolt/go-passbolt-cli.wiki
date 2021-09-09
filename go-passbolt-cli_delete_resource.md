@@ -1,4 +1,4 @@
-## go-passbolt-cli delete resource
+doc/go-passbolt-cli_delete_resource.md## go-passbolt-cli delete resource
 
 Deletes a Passbolt Resource
 
@@ -30,5 +30,5 @@ go-passbolt-cli delete resource [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli delete](go-passbolt-cli_delete.md)	 - Deletes a Passbolt Entity
+* [go-passbolt-cli delete](go-passbolt-cli_delete)	 - Deletes a Passbolt Entity
 

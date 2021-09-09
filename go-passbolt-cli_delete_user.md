@@ -1,4 +1,4 @@
-## go-passbolt-cli delete user
+doc/go-passbolt-cli_delete_user.md## go-passbolt-cli delete user
 
 Deletes a Passbolt User
 
@@ -30,5 +30,5 @@ go-passbolt-cli delete user [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli delete](go-passbolt-cli_delete.md)	 - Deletes a Passbolt Entity
+* [go-passbolt-cli delete](go-passbolt-cli_delete)	 - Deletes a Passbolt Entity
 

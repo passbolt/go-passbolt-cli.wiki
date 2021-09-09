@@ -1,4 +1,4 @@
-## go-passbolt-cli update resource
+doc/go-passbolt-cli_update_resource.md## go-passbolt-cli update resource
 
 Updates a Passbolt Folder
 
@@ -31,5 +31,5 @@ go-passbolt-cli update resource [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli update](go-passbolt-cli_update.md)	 - Updates a Passbolt Entity
+* [go-passbolt-cli update](go-passbolt-cli_update)	 - Updates a Passbolt Entity
 

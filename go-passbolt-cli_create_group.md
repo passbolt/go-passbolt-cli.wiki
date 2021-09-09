@@ -1,4 +1,4 @@
-## go-passbolt-cli create group
+doc/go-passbolt-cli_create_group.md## go-passbolt-cli create group
 
 Creates a Passbolt Group
 
@@ -32,5 +32,5 @@ go-passbolt-cli create group [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli create](go-passbolt-cli_create.md)	 - Creates a Passbolt Entity
+* [go-passbolt-cli create](go-passbolt-cli_create)	 - Creates a Passbolt Entity
 

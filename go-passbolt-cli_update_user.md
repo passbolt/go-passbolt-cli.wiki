@@ -1,4 +1,4 @@
-## go-passbolt-cli update user
+doc/go-passbolt-cli_update_user.md## go-passbolt-cli update user
 
 Updates a Passbolt User
 
@@ -33,5 +33,5 @@ go-passbolt-cli update user [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli update](go-passbolt-cli_update.md)	 - Updates a Passbolt Entity
+* [go-passbolt-cli update](go-passbolt-cli_update)	 - Updates a Passbolt Entity
 

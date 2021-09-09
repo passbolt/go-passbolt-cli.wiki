@@ -1,4 +1,4 @@
-## go-passbolt-cli update group
+doc/go-passbolt-cli_update_group.md## go-passbolt-cli update group
 
 Updates a Passbolt Group
 
@@ -34,5 +34,5 @@ go-passbolt-cli update group [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli update](go-passbolt-cli_update.md)	 - Updates a Passbolt Entity
+* [go-passbolt-cli update](go-passbolt-cli_update)	 - Updates a Passbolt Entity
 

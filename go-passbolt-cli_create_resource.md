@@ -1,4 +1,4 @@
-## go-passbolt-cli create resource
+doc/go-passbolt-cli_create_resource.md## go-passbolt-cli create resource
 
 Creates a Passbolt Resource
 
@@ -35,5 +35,5 @@ go-passbolt-cli create resource [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli create](go-passbolt-cli_create.md)	 - Creates a Passbolt Entity
+* [go-passbolt-cli create](go-passbolt-cli_create)	 - Creates a Passbolt Entity
 

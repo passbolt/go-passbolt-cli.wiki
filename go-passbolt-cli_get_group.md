@@ -1,4 +1,4 @@
-## go-passbolt-cli get group
+doc/go-passbolt-cli_get_group.md## go-passbolt-cli get group
 
 Gets a Passbolt Group
 
@@ -32,5 +32,5 @@ go-passbolt-cli get group [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli get](go-passbolt-cli_get.md)	 - Gets a Passbolt Entity
+* [go-passbolt-cli get](go-passbolt-cli_get)	 - Gets a Passbolt Entity
 

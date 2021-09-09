@@ -1,4 +1,4 @@
-## go-passbolt-cli move resource
+doc/go-passbolt-cli_move_resource.md## go-passbolt-cli move resource
 
 Moves a Passbolt Resource into a Folder
 
@@ -31,5 +31,5 @@ go-passbolt-cli move resource [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli move](go-passbolt-cli_move.md)	 - Moves a Passbolt Entity
+* [go-passbolt-cli move](go-passbolt-cli_move)	 - Moves a Passbolt Entity
 

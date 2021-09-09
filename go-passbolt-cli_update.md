@@ -1,4 +1,4 @@
-## go-passbolt-cli update
+doc/go-passbolt-cli_update.md## go-passbolt-cli update
 
 Updates a Passbolt Entity
 
@@ -25,9 +25,9 @@ Updates a Passbolt Entity
 
 ### SEE ALSO
 
-* [go-passbolt-cli](go-passbolt-cli.md)	 - A CLI tool to interact with Passbolt.
-* [go-passbolt-cli update group](go-passbolt-cli_update_group.md)	 - Updates a Passbolt Group
-* [go-passbolt-cli update resource](go-passbolt-cli_update_resource.md)	 - Updates a Passbolt Resource
-* [go-passbolt-cli update resource](go-passbolt-cli_update_resource.md)	 - Updates a Passbolt Folder
-* [go-passbolt-cli update user](go-passbolt-cli_update_user.md)	 - Updates a Passbolt User
+* [go-passbolt-cli](go-passbolt-cli)	 - A CLI tool to interact with Passbolt.
+* [go-passbolt-cli update group](go-passbolt-cli_update_group)	 - Updates a Passbolt Group
+* [go-passbolt-cli update resource](go-passbolt-cli_update_resource)	 - Updates a Passbolt Resource
+* [go-passbolt-cli update resource](go-passbolt-cli_update_resource)	 - Updates a Passbolt Folder
+* [go-passbolt-cli update user](go-passbolt-cli_update_user)	 - Updates a Passbolt User
 

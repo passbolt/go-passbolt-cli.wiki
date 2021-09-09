@@ -1,4 +1,4 @@
-## go-passbolt-cli share
+doc/go-passbolt-cli_share.md## go-passbolt-cli share
 
 Shares a Passbolt Entity
 
@@ -25,7 +25,7 @@ Shares a Passbolt Entity
 
 ### SEE ALSO
 
-* [go-passbolt-cli](go-passbolt-cli.md)	 - A CLI tool to interact with Passbolt.
-* [go-passbolt-cli share folder](go-passbolt-cli_share_folder.md)	 - Shares a Passbolt Folder
-* [go-passbolt-cli share resource](go-passbolt-cli_share_resource.md)	 - Shares a Passbolt Resource
+* [go-passbolt-cli](go-passbolt-cli)	 - A CLI tool to interact with Passbolt.
+* [go-passbolt-cli share folder](go-passbolt-cli_share_folder)	 - Shares a Passbolt Folder
+* [go-passbolt-cli share resource](go-passbolt-cli_share_resource)	 - Shares a Passbolt Resource
 

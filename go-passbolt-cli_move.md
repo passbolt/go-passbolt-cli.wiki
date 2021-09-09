@@ -1,4 +1,4 @@
-## go-passbolt-cli move
+doc/go-passbolt-cli_move.md## go-passbolt-cli move
 
 Moves a Passbolt Entity
 
@@ -25,7 +25,7 @@ Moves a Passbolt Entity
 
 ### SEE ALSO
 
-* [go-passbolt-cli](go-passbolt-cli.md)	 - A CLI tool to interact with Passbolt.
-* [go-passbolt-cli move folder](go-passbolt-cli_move_folder.md)	 - Moves a Passbolt Folder into a Folder
-* [go-passbolt-cli move resource](go-passbolt-cli_move_resource.md)	 - Moves a Passbolt Resource into a Folder
+* [go-passbolt-cli](go-passbolt-cli)	 - A CLI tool to interact with Passbolt.
+* [go-passbolt-cli move folder](go-passbolt-cli_move_folder)	 - Moves a Passbolt Folder into a Folder
+* [go-passbolt-cli move resource](go-passbolt-cli_move_resource)	 - Moves a Passbolt Resource into a Folder
 

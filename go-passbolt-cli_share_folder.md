@@ -1,4 +1,4 @@
-## go-passbolt-cli share folder
+doc/go-passbolt-cli_share_folder.md## go-passbolt-cli share folder
 
 Shares a Passbolt Folder
 
@@ -33,5 +33,5 @@ go-passbolt-cli share folder [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli share](go-passbolt-cli_share.md)	 - Shares a Passbolt Entity
+* [go-passbolt-cli share](go-passbolt-cli_share)	 - Shares a Passbolt Entity
 

@@ -1,4 +1,4 @@
-## go-passbolt-cli delete folder
+doc/go-passbolt-cli_delete_folder.md## go-passbolt-cli delete folder
 
 Deletes a Passbolt Folder
 
@@ -30,5 +30,5 @@ go-passbolt-cli delete folder [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli delete](go-passbolt-cli_delete.md)	 - Deletes a Passbolt Entity
+* [go-passbolt-cli delete](go-passbolt-cli_delete)	 - Deletes a Passbolt Entity
 

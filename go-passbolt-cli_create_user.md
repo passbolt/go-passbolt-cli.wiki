@@ -1,4 +1,4 @@
-## go-passbolt-cli create user
+doc/go-passbolt-cli_create_user.md## go-passbolt-cli create user
 
 Creates a Passbolt User
 
@@ -34,5 +34,5 @@ go-passbolt-cli create user [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli create](go-passbolt-cli_create.md)	 - Creates a Passbolt Entity
+* [go-passbolt-cli create](go-passbolt-cli_create)	 - Creates a Passbolt Entity
 

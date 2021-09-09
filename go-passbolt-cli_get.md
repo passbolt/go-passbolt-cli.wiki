@@ -1,4 +1,4 @@
-## go-passbolt-cli get
+doc/go-passbolt-cli_get.md## go-passbolt-cli get
 
 Gets a Passbolt Entity
 
@@ -25,9 +25,9 @@ Gets a Passbolt Entity
 
 ### SEE ALSO
 
-* [go-passbolt-cli](go-passbolt-cli.md)	 - A CLI tool to interact with Passbolt.
-* [go-passbolt-cli get folder](go-passbolt-cli_get_folder.md)	 - Gets a Passbolt Folder
-* [go-passbolt-cli get group](go-passbolt-cli_get_group.md)	 - Gets a Passbolt Group
-* [go-passbolt-cli get resource](go-passbolt-cli_get_resource.md)	 - Gets a Passbolt Resource
-* [go-passbolt-cli get user](go-passbolt-cli_get_user.md)	 - Gets a Passbolt User
+* [go-passbolt-cli](go-passbolt-cli)	 - A CLI tool to interact with Passbolt.
+* [go-passbolt-cli get folder](go-passbolt-cli_get_folder)	 - Gets a Passbolt Folder
+* [go-passbolt-cli get group](go-passbolt-cli_get_group)	 - Gets a Passbolt Group
+* [go-passbolt-cli get resource](go-passbolt-cli_get_resource)	 - Gets a Passbolt Resource
+* [go-passbolt-cli get user](go-passbolt-cli_get_user)	 - Gets a Passbolt User
 

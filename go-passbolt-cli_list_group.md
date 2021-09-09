@@ -1,4 +1,4 @@
-## go-passbolt-cli list group
+doc/go-passbolt-cli_list_group.md## go-passbolt-cli list group
 
 Lists Passbolt Groups
 
@@ -33,5 +33,5 @@ go-passbolt-cli list group [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli list](go-passbolt-cli_list.md)	 - Lists Passbolt Entitys
+* [go-passbolt-cli list](go-passbolt-cli_list)	 - Lists Passbolt Entitys
 

@@ -1,4 +1,4 @@
-## go-passbolt-cli configure
+doc/go-passbolt-cli_configure.md## go-passbolt-cli configure
 
 Configure saves the provided global flags to the Config File
 
@@ -30,5 +30,5 @@ go-passbolt-cli configure [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli](go-passbolt-cli.md)	 - A CLI tool to interact with Passbolt.
+* [go-passbolt-cli](go-passbolt-cli)	 - A CLI tool to interact with Passbolt.
 

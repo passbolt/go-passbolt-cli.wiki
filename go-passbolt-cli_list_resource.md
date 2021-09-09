@@ -1,4 +1,4 @@
-## go-passbolt-cli list resource
+doc/go-passbolt-cli_list_resource.md## go-passbolt-cli list resource
 
 Lists Passbolt Resources
 
@@ -35,5 +35,5 @@ go-passbolt-cli list resource [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli list](go-passbolt-cli_list.md)	 - Lists Passbolt Entitys
+* [go-passbolt-cli list](go-passbolt-cli_list)	 - Lists Passbolt Entitys
 

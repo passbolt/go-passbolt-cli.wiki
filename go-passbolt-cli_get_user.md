@@ -1,4 +1,4 @@
-## go-passbolt-cli get user
+doc/go-passbolt-cli_get_user.md## go-passbolt-cli get user
 
 Gets a Passbolt User
 
@@ -30,5 +30,5 @@ go-passbolt-cli get user [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli get](go-passbolt-cli_get.md)	 - Gets a Passbolt Entity
+* [go-passbolt-cli get](go-passbolt-cli_get)	 - Gets a Passbolt Entity
 

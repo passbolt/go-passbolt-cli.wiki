@@ -1,4 +1,4 @@
-## go-passbolt-cli list user
+doc/go-passbolt-cli_list_user.md## go-passbolt-cli list user
 
 Lists Passbolt Users
 
@@ -35,5 +35,5 @@ go-passbolt-cli list user [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli list](go-passbolt-cli_list.md)	 - Lists Passbolt Entitys
+* [go-passbolt-cli list](go-passbolt-cli_list)	 - Lists Passbolt Entitys
 

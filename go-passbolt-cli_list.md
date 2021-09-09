@@ -1,4 +1,4 @@
-## go-passbolt-cli list
+doc/go-passbolt-cli_list.md## go-passbolt-cli list
 
 Lists Passbolt Entitys
 
@@ -25,9 +25,9 @@ Lists Passbolt Entitys
 
 ### SEE ALSO
 
-* [go-passbolt-cli](go-passbolt-cli.md)	 - A CLI tool to interact with Passbolt.
-* [go-passbolt-cli list folder](go-passbolt-cli_list_folder.md)	 - Lists Passbolt Folders
-* [go-passbolt-cli list group](go-passbolt-cli_list_group.md)	 - Lists Passbolt Groups
-* [go-passbolt-cli list resource](go-passbolt-cli_list_resource.md)	 - Lists Passbolt Resources
-* [go-passbolt-cli list user](go-passbolt-cli_list_user.md)	 - Lists Passbolt Users
+* [go-passbolt-cli](go-passbolt-cli)	 - A CLI tool to interact with Passbolt.
+* [go-passbolt-cli list folder](go-passbolt-cli_list_folder)	 - Lists Passbolt Folders
+* [go-passbolt-cli list group](go-passbolt-cli_list_group)	 - Lists Passbolt Groups
+* [go-passbolt-cli list resource](go-passbolt-cli_list_resource)	 - Lists Passbolt Resources
+* [go-passbolt-cli list user](go-passbolt-cli_list_user)	 - Lists Passbolt Users
 

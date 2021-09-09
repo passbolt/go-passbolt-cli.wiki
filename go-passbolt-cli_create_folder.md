@@ -1,4 +1,4 @@
-## go-passbolt-cli create folder
+doc/go-passbolt-cli_create_folder.md## go-passbolt-cli create folder
 
 Creates a Passbolt Folder
 
@@ -31,5 +31,5 @@ go-passbolt-cli create folder [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli create](go-passbolt-cli_create.md)	 - Creates a Passbolt Entity
+* [go-passbolt-cli create](go-passbolt-cli_create)	 - Creates a Passbolt Entity
 

@@ -1,4 +1,4 @@
-## go-passbolt-cli share resource
+doc/go-passbolt-cli_share_resource.md## go-passbolt-cli share resource
 
 Shares a Passbolt Resource
 
@@ -33,5 +33,5 @@ go-passbolt-cli share resource [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli share](go-passbolt-cli_share.md)	 - Shares a Passbolt Entity
+* [go-passbolt-cli share](go-passbolt-cli_share)	 - Shares a Passbolt Entity
 

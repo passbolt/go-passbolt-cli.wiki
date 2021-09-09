@@ -1,4 +1,4 @@
-## go-passbolt-cli move folder
+doc/go-passbolt-cli_move_folder.md## go-passbolt-cli move folder
 
 Moves a Passbolt Folder into a Folder
 
@@ -31,5 +31,5 @@ go-passbolt-cli move folder [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli move](go-passbolt-cli_move.md)	 - Moves a Passbolt Entity
+* [go-passbolt-cli move](go-passbolt-cli_move)	 - Moves a Passbolt Entity
 

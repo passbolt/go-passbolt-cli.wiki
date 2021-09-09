@@ -1,4 +1,4 @@
-## go-passbolt-cli list folder
+doc/go-passbolt-cli_list_folder.md## go-passbolt-cli list folder
 
 Lists Passbolt Folders
 
@@ -33,5 +33,5 @@ go-passbolt-cli list folder [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli list](go-passbolt-cli_list.md)	 - Lists Passbolt Entitys
+* [go-passbolt-cli list](go-passbolt-cli_list)	 - Lists Passbolt Entitys
 

@@ -1,4 +1,4 @@
-## go-passbolt-cli delete group
+doc/go-passbolt-cli_delete_group.md## go-passbolt-cli delete group
 
 Deletes a Passbolt Group
 
@@ -30,5 +30,5 @@ go-passbolt-cli delete group [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli delete](go-passbolt-cli_delete.md)	 - Deletes a Passbolt Entity
+* [go-passbolt-cli delete](go-passbolt-cli_delete)	 - Deletes a Passbolt Entity
 

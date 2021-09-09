@@ -1,4 +1,4 @@
-## go-passbolt-cli get resource
+doc/go-passbolt-cli_get_resource.md## go-passbolt-cli get resource
 
 Gets a Passbolt Resource
 
@@ -30,5 +30,5 @@ go-passbolt-cli get resource [flags]
 
 ### SEE ALSO
 
-* [go-passbolt-cli get](go-passbolt-cli_get.md)	 - Gets a Passbolt Entity
+* [go-passbolt-cli get](go-passbolt-cli_get)	 - Gets a Passbolt Entity
 

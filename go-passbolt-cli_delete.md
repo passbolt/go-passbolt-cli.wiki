@@ -1,4 +1,4 @@
-## go-passbolt-cli delete
+doc/go-passbolt-cli_delete.md## go-passbolt-cli delete
 
 Deletes a Passbolt Entity
 
@@ -26,9 +26,9 @@ Deletes a Passbolt Entity
 
 ### SEE ALSO
 
-* [go-passbolt-cli](go-passbolt-cli.md)	 - A CLI tool to interact with Passbolt.
-* [go-passbolt-cli delete folder](go-passbolt-cli_delete_folder.md)	 - Deletes a Passbolt Folder
-* [go-passbolt-cli delete group](go-passbolt-cli_delete_group.md)	 - Deletes a Passbolt Group
-* [go-passbolt-cli delete resource](go-passbolt-cli_delete_resource.md)	 - Deletes a Passbolt Resource
-* [go-passbolt-cli delete user](go-passbolt-cli_delete_user.md)	 - Deletes a Passbolt User
+* [go-passbolt-cli](go-passbolt-cli)	 - A CLI tool to interact with Passbolt.
+* [go-passbolt-cli delete folder](go-passbolt-cli_delete_folder)	 - Deletes a Passbolt Folder
+* [go-passbolt-cli delete group](go-passbolt-cli_delete_group)	 - Deletes a Passbolt Group
+* [go-passbolt-cli delete resource](go-passbolt-cli_delete_resource)	 - Deletes a Passbolt Resource
+* [go-passbolt-cli delete user](go-passbolt-cli_delete_user)	 - Deletes a Passbolt User
 
