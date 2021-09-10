@@ -15,9 +15,10 @@ passbolt list folder [flags]
 ```
   -c, --columns stringArray   Columns to return, possible Columns:
                               ID, FolderParentID, Name (default [ID,FolderParentID,Name])
+  -f, --folder stringArray    Folders that are in this Folder
   -g, --group stringArray     Folders that are shared with group
   -h, --help                  help for folder
-  -s, --search string         Folders that have this in the name
+  -s, --search string         Folders that have this in the Name
 ```
 
 ### Options inherited from parent commands
