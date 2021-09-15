@@ -13,7 +13,7 @@ passbolt list group [flags]
 ### Options
 
 ```
-  -c, --columns stringArray    Columns to return, possible Columns:
+  -c, --column stringArray     Columns to return, possible Columns:
                                ID, Name (default [ID,Name])
   -h, --help                   help for group
   -m, --managers stringArray   Groups that are in folder

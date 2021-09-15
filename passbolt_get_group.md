@@ -13,10 +13,10 @@ passbolt get group [flags]
 ### Options
 
 ```
-  -c, --columns stringArray   Membership Columns to return, possible Columns:
-                              UserID, Username, UserFirstName, UserLastName, IsGroupManager (default [UserID,IsGroupManager])
-  -h, --help                  help for group
-      --id string             id of Group to Get
+  -c, --column stringArray   Membership Columns to return, possible Columns:
+                             UserID, Username, UserFirstName, UserLastName, IsGroupManager (default [UserID,IsGroupManager])
+  -h, --help                 help for group
+      --id string            id of Group to Get
 ```
 
 ### Options inherited from parent commands

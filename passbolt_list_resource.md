@@ -13,13 +13,13 @@ passbolt list resource [flags]
 ### Options
 
 ```
-  -c, --columns stringArray   Columns to return, possible Columns:
-                              ID, FolderParentID, Name, Username, URI, Password, Description (default [ID,FolderParentID,Name,Username,URI])
-      --favorite              Resources that are marked as favorite
-  -f, --folder stringArray    Resources that are in folder
-  -g, --group stringArray     Resources that are shared with group
-  -h, --help                  help for resource
-      --own                   Resources that are owned by me
+  -c, --column stringArray   Columns to return, possible Columns:
+                             ID, FolderParentID, Name, Username, URI, Password, Description (default [ID,FolderParentID,Name,Username,URI])
+      --favorite             Resources that are marked as favorite
+  -f, --folder stringArray   Resources that are in folder
+  -g, --group stringArray    Resources that are shared with group
+  -h, --help                 help for resource
+      --own                  Resources that are owned by me
 ```
 
 ### Options inherited from parent commands
