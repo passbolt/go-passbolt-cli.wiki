@@ -13,11 +13,11 @@ passbolt list group [flags]
 ### Options
 
 ```
-  -c, --column stringArray     Columns to return, possible Columns:
-                               ID, Name (default [ID,Name])
-  -h, --help                   help for group
-  -m, --managers stringArray   Groups that are in folder
-  -u, --users stringArray      Groups that are shared with group
+  -c, --column stringArray    Columns to return, possible Columns:
+                              ID, Name (default [ID,Name])
+  -h, --help                  help for group
+  -m, --manager stringArray   Groups that are in folder
+  -u, --user stringArray      Groups that are shared with group
 ```
 
 ### Options inherited from parent commands

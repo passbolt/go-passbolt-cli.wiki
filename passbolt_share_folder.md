@@ -13,11 +13,11 @@ passbolt share folder [flags]
 ### Options
 
 ```
-  -g, --groups stringArray   Group id's to share with
-  -h, --help                 help for folder
-      --id string            id of Folder to Share
-  -t, --type int             Permission Type (1 Read Only, 7 Can Update, 15 Owner) (default 1)
-  -u, --users stringArray    User id's to share with
+  -g, --group stringArray   Group id's to share with
+  -h, --help                help for folder
+      --id string           id of Folder to Share
+  -t, --type int            Permission Type (1 Read Only, 7 Can Update, 15 Owner) (default 1)
+  -u, --user stringArray    User id's to share with
 ```
 
 ### Options inherited from parent commands

@@ -13,13 +13,13 @@ passbolt list user [flags]
 ### Options
 
 ```
-  -a, --admin                   Only show Admins
-  -c, --column stringArray      Columns to return, possible Columns:
-                                ID, Username, FirstName, LastName, Role (default [ID,Username,FirstName,LastName,Role])
-  -g, --groups stringArray      Users that are members of groups
-  -h, --help                    help for user
-  -r, --resources stringArray   Users that have access to resources
-  -s, --search string           Search for Users
+  -a, --admin                  Only show Admins
+  -c, --column stringArray     Columns to return, possible Columns:
+                               ID, Username, FirstName, LastName, Role (default [ID,Username,FirstName,LastName,Role])
+  -g, --group stringArray      Users that are members of groups
+  -h, --help                   help for user
+  -r, --resource stringArray   Users that have access to resources
+  -s, --search string          Search for Users
 ```
 
 ### Options inherited from parent commands

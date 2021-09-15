@@ -13,12 +13,12 @@ passbolt update group [flags]
 ### Options
 
 ```
-  -d, --delete                 Remove Users/Managers from Group (default is Adding Users/Managers)
-  -h, --help                   help for group
-      --id string              id of Group to Update
-  -m, --managers stringArray   Managers to Add/Remove to/from Group
-  -n, --name string            Group Name
-  -u, --users stringArray      Users to Add/Remove to/from Group(Including Group Managers)
+  -d, --delete                Remove Users/Managers from Group (default is Adding Users/Managers)
+  -h, --help                  help for group
+      --id string             id of Group to Update
+  -m, --manager stringArray   Managers to Add/Remove to/from Group
+  -n, --name string           Group Name
+  -u, --user stringArray      Users to Add/Remove to/from Group(Including Group Managers)
 ```
 
 ### Options inherited from parent commands

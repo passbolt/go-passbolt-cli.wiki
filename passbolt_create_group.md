@@ -13,10 +13,10 @@ passbolt create group [flags]
 ### Options
 
 ```
-  -h, --help                   help for group
-  -m, --managers stringArray   Managers to Add to Group (atleast 1 is required)
-  -n, --name string            Group Name
-  -u, --users stringArray      Users to Add to Group
+  -h, --help                  help for group
+  -m, --manager stringArray   Managers to Add to Group (atleast 1 is required)
+  -n, --name string           Group Name
+  -u, --user stringArray      Users to Add to Group
 ```
 
 ### Options inherited from parent commands
