@@ -33,4 +33,5 @@ A CLI tool to interact with Passbolt.
 * [passbolt move](passbolt_move)	 - Moves a Passbolt Entity
 * [passbolt share](passbolt_share)	 - Shares a Passbolt Entity
 * [passbolt update](passbolt_update)	 - Updates a Passbolt Entity
+* [passbolt verify](passbolt_verify)	 - Verify Setup the Server Verification
 
