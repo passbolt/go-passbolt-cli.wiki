@@ -14,7 +14,7 @@ passbolt get group [flags]
 
 ```
   -c, --column stringArray   Membership Columns to return, possible Columns:
-                             UserID, Username, UserFirstName, UserLastName, IsGroupManager (default [UserID,IsGroupManager])
+                             UserID, Username, UserFirstName, UserLastName, IsGroupManager (default [UserID,Username,UserFirstName,UserLastName,IsGroupManager])
   -h, --help                 help for group
       --id string            id of Group to Get
 ```
