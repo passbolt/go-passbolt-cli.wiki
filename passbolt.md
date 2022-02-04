@@ -29,6 +29,7 @@ A CLI tool to interact with Passbolt.
 * [passbolt configure](passbolt_configure)	 - Configure saves the provided global flags to the Config File
 * [passbolt create](passbolt_create)	 - Creates a Passbolt Entity
 * [passbolt delete](passbolt_delete)	 - Deletes a Passbolt Entity
+* [passbolt export](passbolt_export)	 - Exports Passbolt Data
 * [passbolt get](passbolt_get)	 - Gets a Passbolt Entity
 * [passbolt list](passbolt_list)	 - Lists Passbolt Entitys
 * [passbolt move](passbolt_move)	 - Moves a Passbolt Entity
