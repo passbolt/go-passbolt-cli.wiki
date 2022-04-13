@@ -17,7 +17,7 @@ passbolt list resource [flags]
                              ID, FolderParentID, Name, Username, URI, Password, Description (default [ID,FolderParentID,Name,Username,URI])
       --favorite             Resources that are marked as favorite
   -f, --folder stringArray   Resources that are in folder
-  -g, --group stringArray    Resources that are shared with group
+  -g, --group string         Resources that are shared with group
   -h, --help                 help for resource
       --own                  Resources that are owned by me
 ```
