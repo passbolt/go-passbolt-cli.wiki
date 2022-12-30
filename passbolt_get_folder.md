@@ -22,6 +22,7 @@ passbolt get folder [flags]
 ```
       --config string               Config File
       --debug                       Enable Debug Logging
+  -j, --json                        Output JSON
       --mfaDelay duration           Delay between MFA Attempts, only used in noninteractive modes (default 10s)
       --mfaMode string              How to Handle MFA, the following Modes exist: none, interactive-totp and noninteractive-totp (default "interactive-totp")
       --mfaRetrys uint              How often to retry TOTP Auth, only used in nointeractive modes (default 3)

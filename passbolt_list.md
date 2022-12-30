@@ -10,6 +10,7 @@ Lists Passbolt Entitys
 
 ```
   -h, --help   help for list
+  -j, --json   Output JSON
 ```
 
 ### Options inherited from parent commands

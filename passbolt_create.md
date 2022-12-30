@@ -10,6 +10,7 @@ Creates a Passbolt Entity
 
 ```
   -h, --help   help for create
+  -j, --json   Output JSON
 ```
 
 ### Options inherited from parent commands
