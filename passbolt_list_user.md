@@ -15,7 +15,7 @@ passbolt list user [flags]
 ```
   -a, --admin                  Only show Admins
   -c, --column stringArray     Columns to return, possible Columns:
-                               ID, Username, FirstName, LastName, Role (default [ID,Username,FirstName,LastName,Role])
+                               ID, Username, FirstName, LastName, Role, CreatedTimestamp, ModifiedTimestamp (default [ID,Username,FirstName,LastName,Role])
   -g, --group stringArray      Users that are members of groups
   -h, --help                   help for user
   -r, --resource stringArray   Users that have access to resources

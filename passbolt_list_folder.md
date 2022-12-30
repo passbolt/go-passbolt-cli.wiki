@@ -14,7 +14,7 @@ passbolt list folder [flags]
 
 ```
   -c, --column stringArray   Columns to return, possible Columns:
-                             ID, FolderParentID, Name (default [ID,FolderParentID,Name])
+                             ID, FolderParentID, Name, CreatedTimestamp, ModifiedTimestamp (default [ID,FolderParentID,Name])
   -f, --folder stringArray   Folders that are in this Folder
   -g, --group stringArray    Folders that are shared with group
   -h, --help                 help for folder
