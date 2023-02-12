@@ -9,8 +9,13 @@ Lists Passbolt Entitys
 ### Options
 
 ```
-  -h, --help   help for list
-  -j, --json   Output JSON
+      --filter string   Define a CEl expression as filter for any list commands. In the expression, all available columns of subcommand can be used (see -c/--column).
+                        See also CEl specifications under https://github.com/google/cel-spec.
+                        Examples:
+                        	--filter '(Name == "SomeName" || matches(Name, "RegExpr")) && URI.startsWith("https://auth.")'
+                        	--filter 'Username == "User" && CreatedTimestamp > timestamp("2022-06-10T00:00:00.000-00:00")'
+  -h, --help            help for list
+  -j, --json            Output JSON
 ```
 
 ### Options inherited from parent commands

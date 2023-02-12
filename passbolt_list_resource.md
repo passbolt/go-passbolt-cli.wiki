@@ -27,6 +27,11 @@ passbolt list resource [flags]
 ```
       --config string               Config File
       --debug                       Enable Debug Logging
+      --filter string               Define a CEl expression as filter for any list commands. In the expression, all available columns of subcommand can be used (see -c/--column).
+                                    See also CEl specifications under https://github.com/google/cel-spec.
+                                    Examples:
+                                    	--filter '(Name == "SomeName" || matches(Name, "RegExpr")) && URI.startsWith("https://auth.")'
+                                    	--filter 'Username == "User" && CreatedTimestamp > timestamp("2022-06-10T00:00:00.000-00:00")'
   -j, --json                        Output JSON
       --mfaDelay duration           Delay between MFA Attempts, only used in noninteractive modes (default 10s)
       --mfaMode string              How to Handle MFA, the following Modes exist: none, interactive-totp and noninteractive-totp (default "interactive-totp")
