@@ -38,4 +38,5 @@ passbolt get resource [flags]
 ### SEE ALSO
 
 * [passbolt get](passbolt_get)	 - Gets a Passbolt Entity
+* [passbolt get resource permission](passbolt_get_resource_permission)	 - Gets Permissions for a Passbolt Resource
 
