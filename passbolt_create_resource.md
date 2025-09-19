@@ -14,6 +14,7 @@ passbolt create resource [flags]
 
 ```
   -d, --description string      Resource Description
+      --expiry string           Expiry as RFC3339 (e.g. 2025-12-31T23:59:59Z) or Go duration (e.g. 48h, 30m)
   -f, --folderParentID string   Folder in which to create the Resource
   -h, --help                    help for resource
   -n, --name string             Resource Name
