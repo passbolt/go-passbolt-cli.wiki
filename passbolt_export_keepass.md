@@ -1,10 +1,10 @@
 doc/passbolt_export_keepass.md## passbolt export keepass
 
-Exports Passbolt to a Keepass File
+Exports Passbolt to a KeePass File
 
 ### Synopsis
 
-Exports Passbolt to a Keepass File
+Exports Passbolt to a KeePass File
 
 ```
 passbolt export keepass [flags]
@@ -13,9 +13,9 @@ passbolt export keepass [flags]
 ### Options
 
 ```
-  -f, --file string       File name of the Keepass File (default "passbolt-export.kdbx")
+  -f, --file string       File name of the KeePass File (default "passbolt-export.kdbx")
   -h, --help              help for keepass
-  -p, --password string   Password for the Keypass File, if empty prompts interactively
+  -p, --password string   Password for the KeePass File, if empty prompts interactively
 ```
 
 ### Options inherited from parent commands

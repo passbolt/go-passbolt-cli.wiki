@@ -37,5 +37,5 @@ Exports Passbolt Data
 ### SEE ALSO
 
 * [passbolt](passbolt)	 - A CLI tool to interact with Passbolt.
-* [passbolt export keepass](passbolt_export_keepass)	 - Exports Passbolt to a Keepass File
+* [passbolt export keepass](passbolt_export_keepass)	 - Exports Passbolt to a KeePass File
 
