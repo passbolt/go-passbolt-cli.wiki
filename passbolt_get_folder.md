@@ -43,4 +43,5 @@ passbolt get folder [flags]
 ### SEE ALSO
 
 * [passbolt get](passbolt_get)	 - Gets a Passbolt Entity
+* [passbolt get folder permission](passbolt_get_folder_permission)	 - Gets Permissions for a Passbolt Folder
 
