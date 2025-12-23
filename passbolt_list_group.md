@@ -13,8 +13,8 @@ passbolt list group [flags]
 ### Options
 
 ```
-  -c, --column stringArray    Columns to return, possible Columns:
-                              ID, Name, CreatedTimestamp, ModifiedTimestamp (default [ID,Name])
+  -c, --column stringArray    Columns to return (default list only for table format; JSON format includes all fields by default).
+                              Possible Columns: ID, Name, CreatedTimestamp, ModifiedTimestamp (default [ID,Name])
   -h, --help                  help for group
   -m, --manager stringArray   Groups that are in folder
   -u, --user stringArray      Groups that are shared with group

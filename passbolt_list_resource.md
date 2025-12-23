@@ -13,8 +13,8 @@ passbolt list resource [flags]
 ### Options
 
 ```
-  -c, --column stringArray   Columns to return, possible Columns:
-                             ID, FolderParentID, Name, Username, URI, Password, Description, CreatedTimestamp, ModifiedTimestamp (default [ID,FolderParentID,Name,Username,URI])
+  -c, --column stringArray   Columns to return (default list only for table format; JSON format includes all fields by default).
+                             Possible Columns: ID, FolderParentID, Name, Username, URI, Password, Description, CreatedTimestamp, ModifiedTimestamp (default [ID,FolderParentID,Name,Username,URI])
       --favorite             Resources that are marked as favorite
   -f, --folder stringArray   Resources that are in folder
   -g, --group string         Resources that are shared with group
