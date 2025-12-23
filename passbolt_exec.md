@@ -46,6 +46,7 @@ passbolt exec -- command [args...] [flags]
       --userPassword string              Passbolt User Password
       --userPrivateKey string            Passbolt User Private Key
       --userPrivateKeyFile string        Passbolt User Private Key File, if set then the userPrivateKey will be Overwritten with the File Content
+      --workers uint                     Number of Concurrent Workers for Expensive Operations. 0 (default) uses the number of CPU cores
 ```
 
 ### SEE ALSO
