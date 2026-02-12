@@ -38,8 +38,8 @@ Updates a Passbolt Entity
 ### SEE ALSO
 
 * [passbolt](passbolt)	 - A CLI tool to interact with Passbolt.
+* [passbolt update folder](passbolt_update_folder)	 - Updates a Passbolt Folder
 * [passbolt update group](passbolt_update_group)	 - Updates a Passbolt Group
 * [passbolt update resource](passbolt_update_resource)	 - Updates a Passbolt Resource
-* [passbolt update resource](passbolt_update_resource)	 - Updates a Passbolt Folder
 * [passbolt update user](passbolt_update_user)	 - Updates a Passbolt User
 

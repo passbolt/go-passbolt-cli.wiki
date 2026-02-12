@@ -1,10 +1,10 @@
 doc/passbolt_update_resource.md## passbolt update resource
 
-Updates a Passbolt Folder
+Updates a Passbolt Resource
 
 ### Synopsis
 
-Updates a Passbolt Folder
+Updates a Passbolt Resource
 
 ```
 passbolt update resource [flags]
@@ -13,9 +13,14 @@ passbolt update resource [flags]
 ### Options
 
 ```
-  -h, --help          help for resource
-      --id string     id of Folder to Update
-  -n, --name string   Folder Name
+  -d, --description string   Resource Description
+      --expiry string        Expiry as RFC3339 (e.g. 2025-12-31T23:59:59Z), duration (e.g. 7d, 12h), or 'none' to clear
+  -h, --help                 help for resource
+      --id string            id of Resource to Update
+  -n, --name string          Resource Name
+  -p, --password string      Resource Password
+      --uri string           Resource URI
+  -u, --username string      Resource Username
 ```
 
 ### Options inherited from parent commands
